@@ -1,16 +1,32 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**sanskarbabar/sanskarbabar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 🕷️ Hey, I'm Sanskar
 
-Here are some ideas to get you started:
+### Your friendly neighborhood developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Building tools, experimenting with AI, and untangling code one thread at a time.**
+
+🔴 Python · 🔵 C++ · 🕸️ Creative tools
+
+</div>
+
+---
+
+## 🕸️ Across the code-verse
+
+I like turning ideas into things people can use. My projects span video editing tools, computer vision, and games.
+
+- 🎬 [DaVinci-YInT-Downloader](https://github.com/sanskarbabar/DaVinci-YInT-Downloader) — bring online video into a DaVinci Resolve workflow.
+- 🎭 [MagicMaskAI](https://github.com/sanskarbabar/MagicMaskAI) — AI-assisted rotoscoping for DaVinci Resolve.
+- 👁️ [VisionX](https://github.com/sanskarbabar/VisionX) — exploring computer vision.
+- 🧩 [Tetris](https://github.com/sanskarbabar/Tetris) — a classic, built in C++.
+
+---
+
+<div align="center">
+
+🕷️ **Swing by my repositories and see what I'm building.** 🕷️
+
+[Explore my work](https://github.com/sanskarbabar?tab=repositories)
+
+</div>

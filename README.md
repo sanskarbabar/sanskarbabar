@@ -10,32 +10,21 @@
 <img src="https://img.shields.io/badge/C%2B%2B-172F63?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++">
 <img src="https://img.shields.io/badge/CREATIVE%20TOOLS-CC1732?style=for-the-badge&logoColor=white" alt="Creative tools">
 
-</div>
+<br><br>
 
----
+<img src="assets/codeverse-panel.svg" alt="The person behind the mask: creative tools, computer vision, AI exploration, games and code." width="100%">
 
-## 🕷️ Behind the mask
+<br>
 
-Hey, I'm **Sanskar** — a developer who likes turning ideas into useful things. I explore creative tools, computer vision, AI, and games.
+**Hey, I'm Sanskar.** I like turning ideas into useful things and exploring what's possible with code.
 
-> 🕸️ Every great project starts with a single thread.
+🕷️ *Every great project starts with a single thread.* 🕷️
 
-## 🔴 Missions in the code-verse
+<br>
 
-| Mission | What it does |
-| :--- | :--- |
-| 🎬 **[DaVinci-YInT-Downloader](https://github.com/sanskarbabar/DaVinci-YInT-Downloader)** | Brings online video into a DaVinci Resolve workflow. |
-| 🎭 **[MagicMaskAI](https://github.com/sanskarbabar/MagicMaskAI)** | AI-assisted rotoscoping for DaVinci Resolve. |
-| 👁️ **[VisionX](https://github.com/sanskarbabar/VisionX)** | Exploring computer vision. |
-| 🧩 **[Tetris](https://github.com/sanskarbabar/Tetris)** | A classic game built in C++. |
+<a href="https://github.com/sanskarbabar?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20THE%20CODE--VERSE-B60928?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories"></a>
 
----
-
-<div align="center">
-
-### 🕷️ Swing by and explore 🕷️
-
-<a href="https://github.com/sanskarbabar?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-B60928?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories"></a>
+<br><br>
 
 **Made in the code-verse. Powered by curiosity.** 🕸️
 

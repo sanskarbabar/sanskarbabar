@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#14050c"/><stop offset=".58" stop-color="#300a15"/><stop offset="1" stop-color="#110912"/></linearGradient><pattern id="dot" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ed5262" opacity=".17"/></pattern></defs>
+<rect x="4" y="4" width="1192" height="472" rx="22" fill="url(#bg)" stroke="#d41b39" stroke-width="4"/><rect x="8" y="8" width="1184" height="464" rx="20" fill="url(#dot)"/>
+<g stroke="#ef5266" stroke-opacity=".23" fill="none" stroke-width="2"><path d="M0 0L300 480M0 60L210 480M0 160L130 480M60 0L390 480M150 0L480 480"/><path d="M0 105Q100 80 135 0M0 210Q180 170 235 0M0 320Q280 270 340 0M0 430Q370 350 450 0"/><path d="M1200 0L900 480M1200 60L990 480M1200 160L1070 480M1140 0L810 480M1050 0L720 480"/><path d="M1200 105Q1100 80 1065 0M1200 210Q1020 170 965 0M1200 320Q920 270 860 0M1200 430Q830 350 750 0"/></g>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+<text x="600" y="80" fill="#ff8794" font-size="22" font-weight="700" letter-spacing="7">THE PERSON BEHIND THE MASK</text>
+<text x="600" y="139" fill="#fff" font-size="47" font-weight="900">IDEAS. CODE. CREATE.</text>
+<text x="600" y="177" fill="#ffc4ca" font-size="21">Curious mind. Creative tools. Endless possibilities.</text>
+<g font-size="20" font-weight="700" letter-spacing="2">
+<rect x="75" y="235" width="230" height="135" rx="12" fill="#1a0b14" stroke="#e12e49" stroke-width="2"/><text x="190" y="285" fill="#ff5368" font-size="31">✦</text><text x="190" y="324" fill="#fff">CREATIVE TOOLS</text>
+<rect x="347" y="235" width="230" height="135" rx="12" fill="#1a0b14" stroke="#e12e49" stroke-width="2"/><text x="462" y="285" fill="#ff5368" font-size="31">◉</text><text x="462" y="324" fill="#fff">COMPUTER VISION</text>
+<rect x="619" y="235" width="230" height="135" rx="12" fill="#1a0b14" stroke="#e12e49" stroke-width="2"/><text x="734" y="285" fill="#ff5368" font-size="31">✧</text><text x="734" y="324" fill="#fff">AI EXPLORATION</text>
+<rect x="891" y="235" width="230" height="135" rx="12" fill="#1a0b14" stroke="#e12e49" stroke-width="2"/><text x="1006" y="285" fill="#ff5368" font-size="31">◆</text><text x="1006" y="324" fill="#fff">GAMES &amp; CODE</text>
+</g><text x="600" y="431" fill="#ffb7c0" font-size="18" letter-spacing="4">ONE IDEA. A THOUSAND POSSIBILITIES.</text></g>
+</svg>

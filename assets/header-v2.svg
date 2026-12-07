@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<rect width="1200" height="300" fill="#15171c"/><rect width="8" height="300" fill="#b9283e"/>
+<g fill="none" stroke="#a32a3c" stroke-width="1.5" opacity=".32"><path d="M1200 0L880 300M1200 0L955 300M1200 0L1030 300M1200 0L1105 300M1200 0L830 225"/><path d="M1000 0Q1035 75 1200 95M930 0Q975 125 1200 150M860 0Q910 180 1200 210M800 0Q850 230 1090 300"/></g>
+<g transform="translate(975 155)" fill="none" stroke="#d43a50" stroke-width="5" stroke-linecap="round"><ellipse cy="4" rx="19" ry="29" fill="#bd273d" stroke="none"/><circle cy="-31" r="12" fill="#bd273d" stroke="none"/><path d="M-16-9L-43-31L-56-52M16-9L43-31L56-52M-19 1L-49-6L-66-20M19 1L49-6L66-20M-19 13L-48 18L-63 33M19 13L48 18L63 33M-13 26L-35 43L-42 58M13 26L35 43L42 58"/></g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="80" y="112" fill="#d68c96" font-size="17" font-weight="700" letter-spacing="5">FRIENDLY NEIGHBORHOOD DEVELOPER</text><text x="76" y="181" fill="#f5f5f6" font-size="72" font-weight="700" letter-spacing="1">SANSKAR</text><text x="80" y="220" fill="#bdc0c7" font-size="22" letter-spacing="2">SOFTWARE DEVELOPMENT</text></g>
+<path d="M80 246H178" stroke="#c42d43" stroke-width="4"/>
+</svg>

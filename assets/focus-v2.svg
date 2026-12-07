@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240">
+<rect width="1200" height="240" fill="#15171c"/><rect width="8" height="240" fill="#b9283e"/>
+<g fill="none" stroke="#a32a3c" stroke-width="1.5" opacity=".26"><path d="M1200 0L930 240M1200 0L1000 240M1200 0L1070 240M1200 0L1140 240M1200 0L850 190"/><path d="M1025 0Q1050 60 1200 85M955 0Q985 105 1200 135M885 0Q925 150 1200 190M825 0Q870 190 1100 240"/></g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="80" y="70" fill="#d68c96" font-size="17" font-weight="700" letter-spacing="4">AREAS OF INTEREST</text><text x="80" y="123" fill="#f5f5f6" font-size="28" font-weight="700">Software engineering</text><text x="80" y="170" fill="#bdc0c7" font-size="21">Data structures &amp; algorithms  ·  Problem-solving  ·  Systems</text></g>
+<path d="M80 196H178" stroke="#c42d43" stroke-width="4"/>
+</svg>
